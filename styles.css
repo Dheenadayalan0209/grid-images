@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+    
+}
+
+header{
+    
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+ }
+
+ h1{
+     font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+    margin: 0 ;
+    
+    
+   
+}
+ p{
+    margin: 0;
+         font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+    
+}
+ul{
+    display: flex;
+}
+li{
+    list-style: none;
+    margin-left: 2em;
+         font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 700;
+}
+
+
+img{
+    width: 100%;
+    margin-bottom: 1em;
+}
+
+ 
